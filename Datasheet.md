@@ -57,7 +57,7 @@ As shown in the left of the following figure, in some application scenarios, dat
 
 ![On-premises Deployment](https://github.com/antonius76/casb_appliance_doc/blob/master/artifact/img/On-premises%20Deployment.png)
 
-However, in some scenarios, even though the data do not leave the perimeter, stricker security policies could be enforcement to prevent potential espionage.
+However, in some scenarios, even though the data do not leave the perimeter, stricker security policies could be enforced to prevent potential espionage.
 
 ### Overhead and Performance 
 ITRI CASB Appliance, based on our own **SE technology**, only introduces **slight overhead**. As shown in the following experimental results, the **overhead** caused by our **SE** is low comparing to merely build indices in plaintext (NOT SECURE) for search.  
