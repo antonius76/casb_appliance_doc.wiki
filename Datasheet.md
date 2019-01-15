@@ -5,7 +5,7 @@
 > "By 2022, 60% of large enterprises will use a CASB to govern some cloud services, up from less than 20% today".
 > -- Gartner 2018
 
-More and more data are flowing to Cloud for storage and for services with benefits of high availability, high mobility and more. However, if data are confidential, it is necessary to consider their security. Therefore, **_Cloud Access Security Brokers_** (**_CASB_**) were born to take care of the security.
+More and more data are flowing to Cloud storages and Cloud services for the benefits of high availability, high mobility and more. However, if data are confidential, it is necessary to consider their security. Therefore, **_Cloud Access Security Brokers_** (**_CASB_**) were born to take care of the security.
 
 ITRI CASB Appliance is a prototype which works just like a CASB for cloud storages. In short, when deployed as a proxy, ITRI CASB Appliance
 - **enforces encryption** on files flowing to cloud storage such as Amazon S3 and Azure Blob
@@ -16,7 +16,7 @@ ITRI CASB Appliance is established
 - with a distinctive [**_Searchable Encryption_**(**_SE_**) **technology**](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#saas-native-encryption-as-a-flagship-to-casb) that is able to selectively retrieve both textual and numerical data stored in Cloud.
 - to help Taiwan local vendors to easily apply our **SE technology** to compete with worldwide leading CASB vendors.
 
-ITRI CASB Appliance can be applied in variety of business, e.g. for [SMB](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-small-and-medium-businesses), [enterprises](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-large-enterprises) or even [CASB players](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-potential-casb-players), to enjoy the offered [key adavantages](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#key-adavantages). 
+ITRI CASB Appliance can be applied in variety of business such as [SMBs](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-small-and-medium-businesses), [enterprises](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-large-enterprises) or even [CASB vendors](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-potential-casb-players), to enjoy the offered [key adavantages](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#key-adavantages). 
 
 ## For small and medium businesses
 ITRI CASB Appliance helps you adopt _Cloud Storage Backends_, such as **AWS S3** and **Azure Blob**, as your storage solution to **reduce IT cost**. You don't have to worry about the security because all files are encrypted before uploading to your rent cloud space. However, even being encrypted, files can still be easily and selectively retrieved by issuing queries to CASB Appliance with (wildcardized) keywords.
