@@ -51,7 +51,7 @@ ITRI CASB Appliance is a turn-key solution which gives you that flagship and per
 > “An on-premises appliance might be required for conformance with certain regulatory or data sovereignty rules, especially if in-line encryption or tokenization is performed” 
 > -- Gartner 2018
 
-The option of on-premises matters if, for security considerations, data have to be encrypted before leaving enterprise perimeter. 
+The option of on-premises matters if, for security considerations, data have to be encrypted **before leaving** enterprise perimeter. 
 
 As shown in the left of the following figure, in some application scenarios, data are to be stored in cloud storage and enterprise policy might require the enforcement of encryption over the data flowing out.
 
