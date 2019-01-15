@@ -22,12 +22,12 @@ ITRI CASB Appliance can be applied in variety of business, e.g. for [SMB](https:
 ITRI CASB Appliance helps you adopt _Cloud Storage Backends_, such as **AWS S3** and **Azure Blob**, as your storage solution to **reduce IT cost**. You don't have to worry about the security because all files are encrypted before uploading to your rent cloud space. However, even being encrypted, files can still be easily and selectively retrieved by issuing queries to CASB Appliance with (wildcardized) keywords.
 
 ## For large enterprises
-With an age-long history, large enterprises tend to have a large volume of data. Generally, such data are divided in tiers where the tier for oldest data is rarely accessed but must to be backup for certain reasons. 
+With an age-long history, large enterprises tend to have a large volume of data. Generally, such data are divided in tiers where the tier for oldest data is rarely accessed yet must to be archived for backup. 
 
 ITRI CASB Appliance helps you **encrypt such backup** and store them to cheap and reliable _cold storages_ such as **AWS Glacier** or the like. Don't worry about the retrieval, ITRI CASB Appliance allows managers to locate what in want efficiently no matter how large the volume is. By querying keyword with wildcards, pattern search is achievable not only for file name, but also file content.
 
 ## For potential CASB players
-ITRI CASB Appliance is made easy to be integrated with your CASB service. Specifically, it permits an easy integration to any system that already relies on the de facto standard, S3 APIs, for cloud storage.
+ITRI CASB Appliance is made easy to be integrated with your CASB service. Specifically, it permits an easy integration to any system that already relies on the **de facto standard, S3 APIs**, for cloud storage, so as to enjoy the advantages.
 
 ## KEY ADAVANTAGES
 ### SaaS-Native Encryption as a Flagship to CASB
