@@ -73,7 +73,7 @@ However, comparing to existing wildcard SEs, our SE gives a **super fast search*
 ## CAN WE SIMPLY TRUST CLOUD STORAGE BACKENDS
 Yes, you may, but at the same time, you RISK your success on the hands of others.
 
-It is widely-accepted to model all cloud storage providers as **_semi-trusted_**, i.e. they always faithfully conduct required services but are also curious on the data stored there. Such a model is reasonable because **privilage staff** inside the services is able to peek at your data, even we assume the outside-hackers are perfectly blocked. ITRI CASB Appliance prevents such risk by enforcing encryption on all of your files while making them searchable.  
+It is widely-accepted to model all cloud storage providers as **_semi-trusted_**, i.e. they always faithfully conduct required services but are also curious on the data stored there. Such a model is reasonable because **privilege staff** inside the services is able to peek at your data, even we assume the outside-hackers are perfectly blocked. ITRI CASB Appliance prevents such risk by enforcing encryption on all of your files while making them searchable.  
 
 ## HAVE TO TRIAL RIGHT NOW
 It is easy to have a trial on the CASB Appiance and to have a taste on what it offers. Please following the [instructions](https://github.com/antonius76/casb_appliance_doc/wiki/Have-a-Trial-on-CASB-Appliance) to have a trial.
