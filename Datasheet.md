@@ -31,7 +31,7 @@ ITRI CASB Appliance is made easy to be integrated with your CASB service. Specif
 
 ## KEY ADAVANTAGES
 ### SaaS-Native Encryption as a Flagship to CASB
-According to Gartner's 2018 Magic Quadrant on CASB Market as shown below, it can be noticed that all CASB leaders in the market own **_SaaS-native encryption_** of somekind. It is so important that McAfee just acquired Skyhigh and own such patents to share and even lead the market.
+According to Gartner's 2018 Magic Quadrant on CASB Market as shown below, it can be noticed that all CASB leaders in the market own **_SaaS-native encryption_** of some kind. It is so important that McAfee just acquired Skyhigh and own such patents to share and even lead the market.
 
 ![Gartner Magic Quadrant on CASB 2018](https://github.com/antonius76/casb_appliance_doc/blob/master/artifact/img/Gartner%20Magic%20Quadrant%20on%20CASB%202018.png)
 
