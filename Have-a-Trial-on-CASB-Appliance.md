@@ -18,7 +18,7 @@ Though in some Linux distributions, you may use APT or YUM to install `awscli`, 
 Here are the official [instructions](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-linux.html) to install `awscli` by `pip`.
 
 ## STEP 1: Direct access to a (compromised) S3 bucket
-Now pretent you are a hacker or a privilage S3 staff who can access a user's S3 bucket. In fact, you are secretly given an IAM token that is assumed compromised by some source.
+Now pretent you are a hacker or a privilage S3 staff who can access a user's S3 bucket. In fact, assume that you are secretly given an IAM token that is compromised by some source.
 
 ```
 aws_access_key_id = AKIAJXHGZ7FQ7QAN2WSA
