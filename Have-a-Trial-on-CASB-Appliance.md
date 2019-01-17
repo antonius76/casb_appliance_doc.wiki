@@ -71,7 +71,7 @@ Now let's access the `hacked-bucket` again except this time we do it via the CAS
 ```
 $ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3api list-objects --bucket=hacked-bucket --profile casb-token
 ```
-> Note that, the option `no-verify-ssl` lets you skip checking CASB Appliance's certificate becuase we do not provide. The option --endpoint-url lets you connect to an S3 endpoint that is not the default AWS.
+> Note that, the option `--no-verify-ssl` asks `awscli` to skip checking CASB Appliance's certificate becuase we do not provide. The option `--endpoint-url` lets you connect to an S3 endpoint that is not the default AWS.
 
 Now you should see the same set of files again.
 
