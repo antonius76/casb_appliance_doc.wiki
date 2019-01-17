@@ -110,7 +110,7 @@ The upload is via the CASB Appliance, so they are encrypted before uploading to 
 
 Besides pretending hacking S3, let's assume a privilege to access the Solr which stores the mentioned **Secure Indices**. 
 
-In this case you can peek whatever you want. The following command can retrieve as many as secure indices you want. Check to see if you can obtain any information useful from the **Secure Indices** in order to launch attacks.
+In this case you can peek whatever you want. The following command can retrieve as many as secure indices you want. Check to see if you can obtain any information useful from the **Secure Indices**.
 ```
 $ curl 'http://113.196.140.212:8983/solr/select?q=*:*&start=0&rows=1000&wt=json&version=2&fl=keywords'
 ``` 
