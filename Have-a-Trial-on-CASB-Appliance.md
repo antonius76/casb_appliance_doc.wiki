@@ -84,7 +84,7 @@ This time, you should be able to execute it because the file is decrypted on-the
 ```
 $ java -jar solrQuery.jar --profile casb-token
 ```
-After invoking the JAR with the option `--profile casb-token`, the right credential associated with the `casb-token` stored in the file `credential` in the folder `./aws` is probed. So you can then query with a correct credential.
+After invoking the JAR with the option `--profile casb-token`, the right credential associated with the `casb-token` stored in the file `credential` in the folder `~/.aws` is probed. So you can then query with a correct credential.
 
 For example, your query can be made for exact matching such as `Mark`. 
 
