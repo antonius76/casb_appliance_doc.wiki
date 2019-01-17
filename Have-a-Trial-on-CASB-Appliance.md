@@ -57,8 +57,8 @@ In organization scenario, organization users access their buckets via the CASB A
 To ask  `awscli` to use a CASB Token, type `aws configure` again and enter the following.
 ```
 $ aws configure --profile casb-token
-AWS Access Key ID [None]: loop
-AWS Secret Access Key [None]: F3D7Dvq02P
+AWS Access Key ID [None]: XIpGQQqskv
+AWS Secret Access Key [None]: LQRKh2Juil
 Default region name [None]: 
 Default output format [None]: 
 ```
