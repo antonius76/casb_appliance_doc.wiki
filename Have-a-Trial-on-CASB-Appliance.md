@@ -112,8 +112,12 @@ Besides pretending hacking S3, let's assume a privilege to access the Solr which
 
 In this case you can peek whatever you want. The following command can retrieve as many as secure indices you want. Check to see if you can obtain any information useful from the **Secure Indices** in order to launch attacks.
 ```
-$ curl http://113.196.140.212:8983/solr/select?q=*:*&start=0&rows=1000&wt=json&version=2&fl=keywords
+$ curl 'http://113.196.140.212:8983/solr/select?q=*:*&start=0&rows=1000&wt=json&version=2&fl=keywords'
 ``` 
+Or in Windows
+```
+$ curl "http://113.196.140.212:8983/solr/select?q=*:*&start=0&rows=1000&wt=json&version=2&fl=keywords"
+```
 
 # CONCLUSION
 With the trial shown above, we know that CASB Appliance enforces encryption for users while allowing keyword search with wilcard * and ? supported. Being a legitimate user, we feel no different because same APIs were used and we know files are protected by encryption and we can query for them anytime from anywhere.
