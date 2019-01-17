@@ -110,15 +110,4 @@ curl http://113.196.140.212:8983/solr/select?q=*:*&start=0&rows=1000&wt=json&ver
 # CONCLUSION
 With the trial shown above, we know that CASB Appliance enforces encryption for users while allowing keyword search with wilcard * and ? supported. Being a legitimate user, we feel no different because same APIs were used and we know files are protected by encryption and we can query for them anytime from anywhere.
 
-However, please tell me (antonius@itri.org.tw) about any problem you might encounter. Thank you for having the trial. 
- 
-
-
-
-
-
-
-
-
-
-
+However, please tell me (antonius@itri.org.tw) about any problem you might encounter. Thank you for having the trial.
