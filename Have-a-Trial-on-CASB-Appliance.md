@@ -1,5 +1,5 @@
 ## Installing AWS Command Line (`awscli`)
-To access Amazon S3 in a popular and generic way, we suggest you installing the _AWS Commnad Line Tool_, `awscli`. Since `awscli` uses standard S3 APIs, using it along with the CASB Appliance also tests the compatibility.
+To access Amazon S3 in a popular and generic way, we suggest you installing the _AWS Commnad Line Tool_ -- `awscli`. Since `awscli` uses standard S3 APIs, using it along with the CASB Appliance also tests the compatibility.
 
 According to your operating system, please follow the following instructions to install `awscli`.
 
@@ -11,15 +11,15 @@ Though in some Linux distributions, you may use APT or YUM to install `awscli`, 
 
 Here are the official [instructions](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-linux.html) to install `awscli` by `pip`.
 
-## Direct access to a (compromised) S3 bucket
-Now pretent you are a hacker or a privilage S3 staff who can access a user's S3 bucket. For this purpose, you are now given an IAM token which is assumed compromised.
+## STEP 1: Direct access to a (compromised) S3 bucket
+Now pretent you are a hacker or a privilage S3 staff who can access a user's S3 bucket. In fact, you are secretly given an IAM token that is assumed compromised by some source.
 
 ```
 aws_access_key_id = AKIAJXHGZ7FQ7QAN2WSA
 aws_secret_access_key = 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
 ```
 
-To ask  `awscli` to use the token, type `aws configure` and enter the compromised IAM token as shown below.
+`awscli` can use the token access the corresponding bucket(s), type `aws configure` and enter the compromised IAM token as shown below.
 ```
 $ aws configure --profile hacked-iam
 AWS Access Key ID [None]: AKIAJXHGZ7FQ7QAN2WSA
@@ -28,33 +28,31 @@ Default region name [None]:
 Default output format [None]: 
 ```
 
-Then you can access the hacked bucket which is associated with the IAM token. Assuming the bucket name is `hacked-bucket`, please type
-
+Then you can access the hacked bucket which is associated with the IAM token. Assuming the bucket name is `hacked-bucket`, typing the following command list the content of the `hacked-bucket` for you. 
 ```
 aws s3 ls s3://hacked-bucket --profile hacked-iam
 ```
-This lists the content of the `hacked-bucket` for you. 
 
-You may notice that there is a file named `solrQuery.jar` which is an executable JAR for conducting efficient query. Please download it by typing
-
-
+You may notice that there is a file named `solrQuery.jar` which is an executable JAR for conducting query in this trial. Please download it by typing
 ```
 aws s3 cp s3://hacked-bucket/solrQuery.jar . --profile hacked-iam
 ```
-
 Then try to execute the JAR by
 ```
 $ java -jar solrQuery.jar
 ```
+You must notice that you are not able to execute it because the JAR file is actually encrypted, and is not executable at all. This is indeed how hackers and privilaged staff will encounter. The encryption preserves the privacy of the bucket owner, even the IAM token and the bucket are compromised. 
 
-But you should not be able to execute it because the JAR file is actually encrypted. This is actually how hackers and privilaged staff will encounter, so as to preserve the privacy of the bucket owner, even the IAM token and the bucket are compromised. 
-
-## Access the bucket as a legitimate user
+## STEP 2: Access the bucket as a legitimate user
 Now let's see how a legitimate user, i.e. the data owner, can access the bucket.
 
-In organization scenario, organization users access their buckets via the CASB Appliance, that will give them a _CASB Token_ in place with their IAM token.
+Legitimate users access their buckets via the CASB Appliance, that uses a _CASB Token_ in place with their IAM token.
+```
+aws_access_key_id = XIpGQQqskv
+aws_secret_access_key = LQRKh2Juil
+```
 
-To ask  `awscli` to use a CASB Token, type `aws configure` again and enter the following.
+Again, to ask  `awscli` to use the CASB Token, type `aws configure` again and enter the following.
 ```
 $ aws configure --profile casb-token
 AWS Access Key ID [None]: XIpGQQqskv
@@ -63,30 +61,29 @@ Default region name [None]:
 Default output format [None]: 
 ```
 
-Now again, let's access the `hacked-bucket`, but this time via the CASB Appliance.
+Now let's access the `hacked-bucket` again except this time we do it via the CASB Appliance.
 ```
 $ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3api list-objects --bucket=hacked-bucket --profile casb-token
 ```
+> Note that, the option `no-verify-ssl` lets you skip checking CASB Appliance's certificate becuase we do not provide. The option --endpoint-url lets you connect to an S3 endpoint that is not the default AWS.
 
 Now you should see the same set of files again.
 
-Now, try to download the `solrQuery.jar` again but this time via the CASB Appliance.
+Now, try to download the `solrQuery.jar` again except this time via the CASB Appliance.
 ```
 $ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3 cp s3://hacked-bucket/solrQuery.jar . --profile casb-token
 ```
 
-This time, you should be able to execute it because during downloading the file is decrypted on-the-fly.
-
+This time, you should be able to execute it because the file is decrypted on-the-fly during downloading.
 ```
 $ java -jar solrQuery.jar --profile casb-iam
 ```
-
 After invoking the JAR, the token associated with the `casb-iam` stored in the file `credential` in the folder `./aws` is probed. Then you can start query.
 
-For example, your query can be made for exact matching such as `Mark`. For better user experience, CASB Appliance supports wildcard search which accepts query words containing `*` and/or `?`. For example, a query word `The*` looks for all files containing at least a word with the prefix `The`. However, unlike usual `*` which can works as arbitrary `?`, our `*` represents up to `?` for both efficiency reason and security reason. 
+For example, your query can be made for exact matching such as `Mark`. For a better user experience, CASB Appliance supports wildcard search which accepts query words containing `*` and/or `?`. For example, a query word `The*` looks for all files containing at least a word with the prefix `The`. However, unlike usual `*` which can works as arbitrary number of `?`, our `*` represents up to 3 `?` for both efficiency and security reason. 
 
 
-## Upload your own files for a taste
+## STEP 3: Upload your own files for a taste
 **WARNING: The bucket `hacked-bucket` is made for public trials. Please upload ONLY insentitive files for test purpose. The uploaded files might be accessed by other potential testers.**
 
 The CASB Appliance currently supports almost all popular file formats. You may upload some of them for a taste.
@@ -101,13 +98,20 @@ The upload is via the CASB Appliance, so they are encrypted before uploading to 
 
 > The **uploading via CASB Appliance** takes longer than direct upload to S3. This is becuase CASB Appliance makes **Secure Indices** by Searchable Encryption for each file. However, the downloading has no such overhead.  
 
-## Does Secure Indices preserves Confidentiality?
+## Does Secure Indices REALLY preserves Confidentiality?
 
-Besides pretending hacking S3, let's assume a previliage to access the Solr which stored the mentioned Secure Indices. 
+Besides pretending hacking S3, let's assume a privilege to access the Solr which stores the mentioned **Secure Indices**. 
 
+In this case you can peek whatever you want. The following command can retrieve as many as secure indices you want. Check to see if you can obtain any information useful from the **Secure Indices** in order to launch attacks.
+```
+curl http://113.196.140.212:8983/solr/select?q=*:*&start=0&rows=1000&wt=json&version=2&fl=keywords
+``` 
 
+# CONCLUSION
+With the trial shown above, we know that CASB Appliance enforces encryption for users while allowing keyword search with wilcard * and ? supported. Being a legitimate user, we feel no different because same APIs were used and we know files are protected by encryption and we can query for them anytime from anywhere.
 
-
+However, please tell me (antonius@itri.org.tw) about any problem you might encounter. Thank you for having the trial. 
+ 
 
 
 
