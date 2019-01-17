@@ -1,5 +1,5 @@
 ## Necessary Tools
-### JAVA JRE
+### Java Rumtime Environment
 We need **Java Rumtime Environment** (**JRE**) in this trial. Please make sure you have one to execute **JAR files**.
 
 If you have not installed JRE yet, you can [get one](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
