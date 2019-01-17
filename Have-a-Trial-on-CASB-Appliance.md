@@ -1,12 +1,18 @@
-## Installing AWS Command Line (`awscli`)
+## Necessary Tools
+### JAVA JRE
+We need **Java Rumtime Environment** (**JRE**) in this trial. Please make sure you have one to execute **JAR files**.
+
+If you have not installed JRE yet, you can [get one](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
+### AWS Command Line (`awscli`)
 To access Amazon S3 in a popular and generic way, we suggest you installing the _AWS Commnad Line Tool_ -- `awscli`. Since `awscli` uses standard S3 APIs, using it along with the CASB Appliance also tests the compatibility.
 
 According to your operating system, please follow the following instructions to install `awscli`.
 
-### Windows
+#### Windows
 You may install `awscli` by [MSI installer](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-windows.html#install-msi-on-windows) for Windows. However, there are [alternative ways](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-windows.html) to do the same.
 
-### Linux
+#### Linux
 Though in some Linux distributions, you may use APT or YUM to install `awscli`, Amazon suggests using `pip` to get the latest version of it.
 
 Here are the official [instructions](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-linux.html) to install `awscli` by `pip`.
