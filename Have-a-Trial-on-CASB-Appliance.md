@@ -87,7 +87,9 @@ For example, your query can be made for exact matching such as `Mark`. For bette
 
 
 ## Upload your own files for a taste
-The CASB Appliance currently supports the following file formats. You may upload some of them for a taste.
+**WARNING: The bucket `hacked-bucket` is made for public trials. Please upload ONLY insentitive files for test purpose. The uploaded files might be accessed by other potential testers.**
+
+The CASB Appliance currently supports almost all popular file formats. You may upload some of them for a taste.
 
 For example, if you wants to upload a file named `test.docx` on your current folder, type
 
