@@ -82,11 +82,13 @@ $ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3 cp s3://hac
 
 This time, you should be able to execute it because the file is decrypted on-the-fly during downloading.
 ```
-$ java -jar solrQuery.jar --profile casb-iam
+$ java -jar solrQuery.jar --profile casb-token
 ```
-After invoking the JAR, the token associated with the `casb-iam` stored in the file `credential` in the folder `./aws` is probed. Then you can start query.
+After invoking the JAR with the option `--profile casb-token`, the right credential associated with the `casb-token` stored in the file `credential` in the folder `./aws` is probed. So you can then query with a correct credential.
 
-For example, your query can be made for exact matching such as `Mark`. For a better user experience, CASB Appliance supports wildcard search which accepts query words containing `*` and/or `?`. For example, a query word `The*` looks for all files containing at least a word with the prefix `The`. However, unlike usual `*` which can works as arbitrary number of `?`, our `*` represents up to 3 `?` for both efficiency and security reason. 
+For example, your query can be made for exact matching such as `Mark`. 
+
+For a better user experience, CASB Appliance supports wildcard search which accepts query words containing `*` and/or `?`. For example, a query word `The*` looks for all files containing at least a word with the prefix `The`. However, unlike usual `*` which can works as arbitrary number of `?`, our `*` represents up to 3 `?` for both efficiency and security reason.
 
 
 ## STEP 3: Upload your own files for a taste
