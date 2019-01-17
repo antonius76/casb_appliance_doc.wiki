@@ -1,7 +1,7 @@
 ## Installing AWS Command Line (`awscli`)
 To access Amazon S3 in a popular and generic way, we suggest you installing the _AWS Commnad Line Tool_, `awscli`. Since `awscli` uses standard S3 APIs, using it along with the CASB Appliance also tests the compatibility.
 
-According to your operating system, please follow the following instructions.
+According to your operating system, please follow the following instructions to install `awscli`.
 
 ### Windows
 You may install `awscli` by [MSI installer](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-windows.html#install-msi-on-windows) for Windows. However, there are [alternative ways](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-windows.html) to do the same.
