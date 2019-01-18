@@ -9,10 +9,10 @@ To access Amazon S3 in a popular and generic way, we suggest you installing the 
 
 According to your operating system, please follow the following instructions to install `awscli`.
 
-#### Windows
+#### For Windows
 You may install `awscli` by [MSI installer](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-windows.html#install-msi-on-windows) for Windows. However, there are [alternative ways](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-windows.html) to do the same.
 
-#### Linux
+#### For Linux
 Though in some Linux distributions, you may use APT or YUM to install `awscli`, Amazon suggests using `pip` to get the latest version of it.
 
 Here are the official [instructions](https://docs.aws.amazon.com/en_us/cli/latest/userguide/install-linux.html) to install `awscli` by `pip`.
