@@ -16,9 +16,7 @@ ITRI CASB Appliance is established
 - with a distinctive [**_Searchable Encryption_**(**_SE_**) **technology**](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#saas-native-encryption-as-a-flagship-to-casb) that is able to selectively retrieve both **textual<sup>1</sup>** and **numerical<sup>2</sup>** data stored in Cloud.
 - to help Taiwan local vendors to easily apply our **SE technology** to compete with worldwide leading CASB vendors.
 
-> <sup>1</sup> ITRI CASB Appliance currently supports (wildcardized) keyword full-content search 
-
-> <sup>2</sup> The search over numerical data can be added-on per request
+> <sup>1</sup> ITRI CASB Appliance currently supports (wildcardized) keyword full-content search <br/><sup>2</sup> The search over numerical data can be added-on per request
 
 ITRI CASB Appliance can be applied in variety of business such as [SMBs](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-small-and-medium-businesses), [enterprises](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-large-enterprises) or even [CASB vendors](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-potential-casb-players), to enjoy the offered [advantages](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#key-advantages). 
 
