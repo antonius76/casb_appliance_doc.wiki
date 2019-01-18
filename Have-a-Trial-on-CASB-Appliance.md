@@ -47,7 +47,7 @@ Then try to execute the JAR by
 ```
 $ java -jar solrQuery.jar
 ```
-You must notice that you are not able to execute it because the JAR file is actually encrypted, and is not executable at all. This is indeed how hackers and privilaged staff will encounter. The encryption preserves the privacy of the bucket owner, even the IAM token and the bucket are compromised. 
+You must notice that you are not able to execute it because the JAR file is actually encrypted, and thus is not executable at all. This is indeed how hackers and privilaged staff will encounter. The encryption preserves the privacy of the bucket owner, even the IAM token and the bucket are compromised. 
 
 ## STEP 2: Access the bucket as a legitimate user
 Now let's see how a legitimate user, i.e. the data owner, can access the bucket.
