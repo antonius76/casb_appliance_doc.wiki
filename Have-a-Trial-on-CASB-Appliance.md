@@ -73,7 +73,7 @@ $ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3api list-obj
 ```
 > Note that, the option `--no-verify-ssl` asks `awscli` to skip checking CASB Appliance's certificate becuase we do not provide. The option `--endpoint-url` lets you connect to an S3 endpoint that is not the default AWS.
 
-Now you should see the same set of files again.
+Now you should see the same set of files again. Please ignore the warnings due to the option `--no-verify-ssl`.
 
 Now, try to download the `solrQuery.jar` again except this time via the CASB Appliance.
 ```
