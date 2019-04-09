@@ -9,8 +9,10 @@ More and more data are flowing to Cloud storages and Cloud services for the bene
 
 ITRI CASB Appliance is a prototype which works just like a CASB for cloud storages. In short, when deployed as a proxy, ITRI CASB Appliance
 - **enforces encryption** on files flowing to cloud storage such as Amazon S3 and Azure Blob
-- helps reduce IT cost on storage while allowing [**selective retrieval**](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#overhead-and-performance) even AES encryption is enforced
+- helps reduce IT cost on storage by securely leveraging Clouds while allowing **[selective retrieval]** even AES encryption is enforced
 - enables **easy integration** to any application or CASB products based on the de facto S3 API
+
+[selective retrieval]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#overhead-and-performance)
 
 ITRI CASB Appliance is established 
 - with a distinctive [**_Searchable Encryption_**(**_SE_**) **technology**](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#saas-native-encryption-as-a-flagship-to-casb) that is able to selectively retrieve both **textual<sup>1</sup>** and **numerical<sup>2</sup>** data stored in Cloud.
@@ -18,10 +20,14 @@ ITRI CASB Appliance is established
 
 > <sup>1</sup> ITRI CASB Appliance currently supports (wildcardized) keyword full-content search <br/><sup>2</sup> The search over numerical data can be added-on per request
 
-ITRI CASB Appliance can be applied in variety of business such as [SMBs](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-small-and-medium-businesses), [enterprises](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-large-enterprises) or even [CASB vendors](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-potential-casb-players), to enjoy the offered [advantages](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#key-advantages). 
+ITRI CASB Appliance can be applied in variety of business such as [Startups], [enterprises] and [CASB vendors](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-potential-casb-players), to enjoy the offered [advantages](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#key-advantages). 
 
-## For small and medium businesses
-ITRI CASB Appliance helps you adopt _Cloud Storage Backends_, such as **AWS S3** and **Azure Blob**, as your storage solution to **reduce IT cost**. You don't have to worry about the security because all files are encrypted before uploading to your rent cloud space. However, even being encrypted, files can still be easily and selectively retrieved by issuing queries to CASB Appliance with (wildcardized) keywords.
+[Startups]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-startups)
+[enterprises]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-large-enterprises)
+[CASB vendors]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-potential-casb-players)
+
+## For startups
+ITRI CASB Appliance helps startups adopt _Cloud Storage Backends_, such as **AWS S3** and **Azure Blob** in order to avoid expensive procurement at risky stages. You don't have to worry about the security because all files are encrypted before uploading to the rented cloud storage. However, even being encrypted, files can still be easily and selectively retrieved by issuing queries to CASB Appliance with (wildcardized) keywords.
 
 ## For large enterprises
 With an age-long history, large enterprises tend to have a large volume of data. Generally, such data are divided in tiers where the tier for oldest data is rarely accessed yet must to be archived for backup. 
@@ -53,7 +59,7 @@ ITRI CASB Appliance is a turn-key solution which gives you that flagship and per
 > “An on-premises appliance might be required for conformance with certain regulatory or data sovereignty rules, especially if in-line encryption or tokenization is performed” 
 > -- Gartner 2018
 
-The option of on-premises matters if, for security considerations, data have to be encrypted **before leaving** enterprise perimeter. 
+The option of on-premises matters if, for security considerations, data (including the keywords you are using) have to be encrypted **before leaving** enterprise perimeter. 
 
 As shown in the left of the following figure, in some application scenarios, data are to be stored in cloud storage and enterprise policy might require the enforcement of encryption over the data flowing out.
 
@@ -78,4 +84,4 @@ Yes, you may, but at the same time, you RISK your success on the hands of others
 It is widely-accepted to model all cloud storage providers as **_semi-trusted_**, i.e. they always faithfully conduct required services but are also curious on the data stored there. Such a model is reasonable because **privilege staff** inside the services is able to peek at your data, even we assume the outside-hackers are perfectly blocked. ITRI CASB Appliance prevents such risk by enforcing encryption on all of your files without sacrificing the convenience.  
 
 ## HAVE TO TRIAL RIGHT NOW
-It is easy to have a trial on the CASB Appliance and to have a taste on what it offers. Please follow the [instructions](https://github.com/antonius76/casb_appliance_doc/wiki/Have-a-Trial-on-CASB-Appliance) to have a trial.
+It is easy to have a trial on the CASB Appliance and to have a taste on what it offers. Please follow the [instructions](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Have-a-Trial-on-CASB-Appliance) to have a trial.
