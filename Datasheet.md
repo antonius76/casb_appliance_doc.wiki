@@ -12,7 +12,7 @@ ITRI CASB Appliance is a prototype which works just like a CASB for cloud storag
 - helps reduce IT cost on storage by securely leveraging Clouds while allowing **[selective retrieval]** even AES encryption is enforced
 - enables **easy integration** to any application or CASB products based on the de facto S3 API
 
-[selective retrieval]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#overhead-and-performance)
+[selective retrieval]:(https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#overhead-and-performance)
 
 ITRI CASB Appliance is established 
 - with a distinctive [**_Searchable Encryption_**(**_SE_**) **technology**](https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#saas-native-encryption-as-a-flagship-to-casb) that is able to selectively retrieve both **textual<sup>1</sup>** and **numerical<sup>2</sup>** data stored in Cloud.
@@ -20,11 +20,12 @@ ITRI CASB Appliance is established
 
 > <sup>1</sup> ITRI CASB Appliance currently supports (wildcardized) keyword full-content search <br/><sup>2</sup> The search over numerical data can be added-on per request
 
-ITRI CASB Appliance can be applied in variety of business such as [Startups], [enterprises] and [CASB vendors](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-potential-casb-players), to enjoy the offered [advantages](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#key-advantages). 
+ITRI CASB Appliance can be applied in variety of business such as [startups], [enterprises] and [CASB vendors] to enjoy the offered [advantages]. 
 
-[Startups]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-startups)
-[enterprises]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-large-enterprises)
-[CASB vendors]:(https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Datasheet#for-potential-casb-players)
+[Startups]:(https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-startups)
+[enterprises]:(https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-large-enterprises)
+[CASB vendors]:(https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#for-potential-casb-players)
+[advantages]:(https://github.com/antonius76/casb_appliance_doc/wiki/Datasheet#key-advantages)
 
 ## For startups
 ITRI CASB Appliance helps startups adopt _Cloud Storage Backends_, such as **AWS S3** and **Azure Blob** in order to avoid expensive procurement at risky stages. You don't have to worry about the security because all files are encrypted before uploading to the rented cloud storage. However, even being encrypted, files can still be easily and selectively retrieved by issuing queries to CASB Appliance with (wildcardized) keywords.
