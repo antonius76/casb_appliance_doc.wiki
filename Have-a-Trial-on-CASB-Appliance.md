@@ -99,7 +99,7 @@ The CASB Appliance currently supports almost all popular file formats. You may u
 For example, if you wants to upload a file named `test.docx` on your current folder, type
 
 ```
-$ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3 cp test.docx s3://hacked-bucket/test.docx . --profile casb-token
+$ aws --no-verify-ssl --endpoint-url=https://113.196.140.212:8080 s3 cp test.docx s3://hacked-bucket/test.docx --profile casb-token
 ```
 
 The upload is via the CASB Appliance, so they are encrypted before uploading to the S3 bucket. Then you may either check if the uploaded file is really encrypted or check if you can locate the encrypted file by using SolrQuery as demonstrated in [the above step](https://github.com/ITRI-ICL-DivX/casb_appliance/wiki/Have-a-Trial-on-CASB-Appliance#access-the-bucket-as-a-legitimate-user).
